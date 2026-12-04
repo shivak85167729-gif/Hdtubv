@@ -1,0 +1,8 @@
+{
+  "name": "Nexon Ai",
+  "description": "Nexon Ai – Bilingual Hindi and English intelligent AI assistant created by Shivanshu (Nexon Technologies) in a Black and Electric Blue theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
